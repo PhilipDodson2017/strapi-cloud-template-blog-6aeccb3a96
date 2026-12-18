@@ -1,0 +1,39 @@
+{
+  "kind": "singleType",
+  "collectionName": "site_settings",
+  "info": {
+    "singularName": "site-setting",
+    "pluralName": "site-settings",
+    "displayName": "Site Settings"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "attributes": {
+    "brand": {
+      "type": "string",
+      "required": true
+    },
+    "brandSubtext": {
+      "type": "string"
+    },
+    "links": {
+      "type": "component",
+      "repeatable": true,
+      "component": "shared.link"
+    },
+    "fab": {
+      "type": "component",
+      "repeatable": false,
+      "component": "shared.fab"
+    },
+    "footerPaidDisclaimer": {
+      "type": "text"
+    },
+    "social": {
+      "type": "component",
+      "repeatable": false,
+      "component": "shared.social"
+    }
+  }
+}

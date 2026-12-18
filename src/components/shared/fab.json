@@ -1,0 +1,19 @@
+{
+  "collectionName": "shared.fab",
+  "info": {
+    "displayName": "Floating Action Button",
+    "icon": "cursor"
+  },
+  "options": {},
+  "attributes": {
+    "ariaLabel": {
+      "type": "string"
+    },
+    "actionButtonText": {
+      "type": "string"
+    },
+    "planksButtonText": {
+      "type": "string"
+    }
+  }
+}

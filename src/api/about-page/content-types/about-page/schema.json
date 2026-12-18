@@ -1,0 +1,20 @@
+{
+  "kind": "singleType",
+  "collectionName": "about_pages",
+  "info": {
+    "singularName": "about-page",
+    "pluralName": "about-pages",
+    "displayName": "About Page"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "attributes": {
+    "signTheActText": {
+      "type": "string"
+    },
+    "readThePlanksText": {
+      "type": "string"
+    }
+  }
+}

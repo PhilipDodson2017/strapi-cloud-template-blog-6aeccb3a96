@@ -1,0 +1,24 @@
+{
+  "collectionName": "shared.social",
+  "info": {
+    "displayName": "Social Links",
+    "icon": "share"
+  },
+  "options": {},
+  "attributes": {
+    "facebookLabel": {
+      "type": "string"
+    },
+    "instagramLabel": {
+      "type": "string"
+    },
+    "deviceLabel": {
+      "type": "string"
+    },
+    "messages": {
+      "type": "component",
+      "repeatable": false,
+      "component": "shared.social-messages"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "collectionName": "home.video-credit",
+  "info": {
+    "displayName": "Video Credit",
+    "icon": "camera"
+  },
+  "options": {},
+  "attributes": {
+    "text": {
+      "type": "string"
+    },
+    "licenseLabel": {
+      "type": "string"
+    },
+    "licenseHref": {
+      "type": "string"
+    }
+  }
+}

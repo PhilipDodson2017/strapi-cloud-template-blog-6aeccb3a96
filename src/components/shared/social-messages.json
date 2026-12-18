@@ -1,0 +1,25 @@
+{
+  "collectionName": "shared.social-messages",
+  "info": {
+    "displayName": "Share Messages",
+    "icon": "comment"
+  },
+  "options": {},
+  "attributes": {
+    "instagramApp": {
+      "type": "text"
+    },
+    "instagramWeb": {
+      "type": "text"
+    },
+    "cardShared": {
+      "type": "text"
+    },
+    "copied": {
+      "type": "text"
+    },
+    "failed": {
+      "type": "text"
+    }
+  }
+}

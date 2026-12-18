@@ -1,0 +1,19 @@
+{
+  "collectionName": "home.nudge",
+  "info": {
+    "displayName": "Signature Nudge",
+    "icon": "bell"
+  },
+  "options": {},
+  "attributes": {
+    "question": {
+      "type": "string"
+    },
+    "yesLabel": {
+      "type": "string"
+    },
+    "noLabel": {
+      "type": "string"
+    }
+  }
+}
