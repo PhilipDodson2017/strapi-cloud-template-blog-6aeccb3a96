@@ -1,0 +1,26 @@
+{
+  "collectionName": "shared.link",
+  "info": {
+    "displayName": "Nav Link",
+    "icon": "link"
+  },
+  "options": {},
+  "attributes": {
+    "key": {
+      "type": "string",
+      "required": true
+    },
+    "label": {
+      "type": "string",
+      "required": true
+    },
+    "href": {
+      "type": "string",
+      "required": true
+    },
+    "external": {
+      "type": "boolean",
+      "default": false
+    }
+  }
+}

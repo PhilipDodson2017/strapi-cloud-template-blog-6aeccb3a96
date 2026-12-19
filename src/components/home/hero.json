@@ -1,0 +1,24 @@
+{
+  "collectionName": "home.hero",
+  "info": {
+    "displayName": "Hero",
+    "icon": "headline"
+  },
+  "options": {},
+  "attributes": {
+    "eyebrow": {
+      "type": "string"
+    },
+    "titleLines": {
+      "type": "json"
+    },
+    "ctaText": {
+      "type": "string"
+    },
+    "videoCredit": {
+      "type": "component",
+      "repeatable": false,
+      "component": "home.video-credit"
+    }
+  }
+}

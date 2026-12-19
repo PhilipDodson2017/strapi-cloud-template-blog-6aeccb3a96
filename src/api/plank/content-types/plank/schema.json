@@ -1,0 +1,39 @@
+{
+  "kind": "collectionType",
+  "collectionName": "planks",
+  "info": {
+    "singularName": "plank",
+    "pluralName": "planks",
+    "displayName": "Plank"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "attributes": {
+    "number": {
+      "type": "string",
+      "required": true
+    },
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "freedom": {
+      "type": "text",
+      "required": true
+    },
+    "freedomLead": {
+      "type": "string"
+    },
+    "summary": {
+      "type": "text"
+    },
+    "detail": {
+      "type": "text"
+    },
+    "order": {
+      "type": "integer",
+      "required": true
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "kind": "singleType",
+  "collectionName": "planks_pages",
+  "info": {
+    "singularName": "planks-page",
+    "pluralName": "planks-pages",
+    "displayName": "Planks Page"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "choosePlankAriaLabel": {
+      "type": "string"
+    }
+  }
+}

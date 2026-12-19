@@ -1,0 +1,16 @@
+{
+  "collectionName": "home.action-section",
+  "info": {
+    "displayName": "Action Section",
+    "icon": "pencil"
+  },
+  "options": {},
+  "attributes": {
+    "titleLines": {
+      "type": "json"
+    },
+    "note": {
+      "type": "text"
+    }
+  }
+}
