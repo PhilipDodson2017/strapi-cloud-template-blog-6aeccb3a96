@@ -119,7 +119,12 @@ test("every component the model points at exists and carries its fields", () => 
     const [category, name] = id.split(".");
     const comp = component(category, name);
     assert.ok(comp, `component ${id} is missing`);
-    assert.equal(comp.collectionName, id.replace(".", "."), `${id} collectionName should keep the dotted id`);
+    // The table name has to be a bare identifier. It used to be the dotted
+    // component id, which Postgres reads as database.schema.table and refuses:
+    //   cross-database references are not implemented: "public.shared.social_cmps"
+    // tests/db-table-names.test.mjs holds the full naming rule; this keeps the
+    // shape honest where the component is first checked.
+    assert.match(comp.collectionName, /^components_[a-z0-9_]+$/, `${id} needs a flat table name, got "${comp.collectionName}"`);
     for (const f of fields) assert.ok(f in comp.attributes, `component ${id} is missing "${f}"`);
   }
 
